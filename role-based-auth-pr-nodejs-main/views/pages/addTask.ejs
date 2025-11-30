@@ -1,0 +1,144 @@
+<%- include('../partials/header') %>
+
+<!-- ============================================================== -->
+<!-- End Left Sidebar - style you can find in sidebar.scss  -->
+<!-- ============================================================== -->
+<!-- ============================================================== -->
+<!-- Page wrapper  -->
+<!-- ============================================================== -->
+<div class="page-wrapper">
+  <!-- ============================================================== -->
+  <!-- Bread crumb and right sidebar toggle -->
+  <!-- ============================================================== -->
+  <div class="page-breadcrumb">
+    <div class="row">
+      <div class="col-12 d-flex no-block align-items-center">
+        <h4 class="page-title">Form Basic</h4>
+        <div class="ml-auto text-right">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="#">Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Library</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ============================================================== -->
+  <!-- End Bread crumb and right sidebar toggle -->
+  <!-- ============================================================== -->
+  <!-- ============================================================== -->
+  <!-- Container fluid  -->
+  <!-- ============================================================== -->
+  <div class="container-fluid">
+    <!-- ============================================================== -->
+    <!-- Start Page Content -->
+    <!-- ============================================================== -->
+    <div class="row">
+      <div class="col-md-12">
+        <div class="card">
+          <form class="form-horizontal" action="/addTask" method="POST">
+            <div class="card-body">
+              <h4 class="card-title">Add Employee</h4>
+
+              <div class="form-group row">
+                <label for="managerName" class="col-sm-3 text-right control-label col-form-label">Task Title</label>
+                <div class="col-sm-9">
+                  <input
+                    type="text"
+                    name="title"
+                    class="form-control"
+                    id="taskTitle"
+                    placeholder="Enter Task Title Here"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label for="description" class="col-sm-3 text-right control-label col-form-label">Description</label>
+                <div class="col-sm-9">
+                  <textarea
+                    name="description"
+                    class="form-control"
+                    id="description"
+                    placeholder="Description"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+             </div>
+
+              <div class="form-group row">
+                <label for="employeeEmail" class="col-sm-3 text-right control-label col-form-label">Employee Email</label>
+                <div class="col-sm-9">
+                  <input
+                    type="email"
+                    name="email"
+                    class="form-control"
+                    id="employeeEmail"
+                    placeholder="Employee Email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label for="assignedToId" class="col-sm-3 text-right control-label col-form-label">Assigned To</label>
+                <div class="col-sm-9">
+                  <select
+                    type="email"
+                    name="email"
+                    class="form-control"
+                    id="employeeEmail"
+                    placeholder="Employee Email"
+                    required
+                  >
+                    <option value="" selected disabled>---select employee---</option>
+                    <% employee.forEach((emp)=>{ %>
+                        <option value="<%= emp.id %>"><%= emp.name %></option>
+                    <% }) %>
+                </select>
+                </div>
+              </div>
+
+              <div class="form-group row">
+                <label for="dueDate" class="col-sm-3 text-right control-label col-form-label">Due Date</label>
+                <div class="col-sm-9">
+                  <input
+                    type="date"
+                    name="dueDate"
+                    class="form-control"
+                    id="dueDate"
+                  />
+                </div>
+              </div>
+
+            <div class="border-top">
+              <div class="card-body">
+                <button type="submit" class="btn btn-primary">Add Employee</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- editor -->
+    <!-- ============================================================== -->
+    <!-- End PAge Content -->
+    <!-- ============================================================== -->
+    <!-- ============================================================== -->
+    <!-- Right sidebar -->
+    <!-- ============================================================== -->
+    <!-- .right-sidebar -->
+    <!-- ============================================================== -->
+    <!-- End Right sidebar -->
+    <!-- ============================================================== -->
+  </div>
+  <!-- ============================================================== -->
+  <!-- End Container fluid  -->
+  <!-- ============================================================== -->
+
+  <%- include('../partials/footer') %></div
+>
